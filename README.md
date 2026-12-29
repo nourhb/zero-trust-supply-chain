@@ -6,6 +6,14 @@
 [![Kyverno](https://img.shields.io/badge/policy-Kyverno-orange)](https://kyverno.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+## Screenshots
+
+![Home](screenshots/home.png)
+
+![Mobile](screenshots/mobile.png)
+
+Architecture diagram from the repository docs, rendered with the project summary. This project runs on Kubernetes and cloud infrastructure, so there is no local web UI to capture.
+
 A complete, working **zero-trust software supply chain** for containers:
 every image is **built → scanned → signed (keyless) → attested (SLSA + SBOM)**,
 and the Kubernetes cluster **re-verifies everything at admission time**
